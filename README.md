@@ -1,4 +1,4 @@
-# 🏦 BankBot RAG: System Automatycznej Obsługi Klienta Bankowego
+# 🏦 BankBot RAG: System Automatycznej Obsługi Klienta Bankowego PoC
 
 ## 📖 Opis Projektu
 Projekt to zaawansowany system typu **RAG (Retrieval-Augmented Generation)**, zaprojektowany do precyzyjnego udzielania odpowiedzi na pytania dotyczące oferty bankowej (opłaty, prowizje, regulaminy). System łączy potęgę wyszukiwania semantycznego (Vector Search) z zaawansowanym wnioskowaniem modeli językowych klasy Enterprise, co pozwala na automatyzację obsługi klienta przy zachowaniu najwyższej wiarygodności danych.
