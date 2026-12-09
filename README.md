@@ -158,4 +158,4 @@ Projekt zawiera narzędzie do porównywania raportów, które pozwala na:
   *    python dashboard_compare.py
 
 ``
-      ##  [**Pozostałe projekty**](https://github.com/piotrwalas1) - https://github.com/piotrwalas1
+       [**Pozostałe projekty**](https://github.com/piotrwalas1) - https://github.com/piotrwalas1
